@@ -1,4 +1,3 @@
-# kelime-yakalama-oyunu Markdown
 # Kelime Yakalama Oyunu
 
 Python ve `tkinter` kullanılarak geliştirilmiş, hedef kategoriye göre düşen kelime kartlarını yakalamaya dayalı masaüstü oyunu. Bu proje tarafımdan geliştirilmiştir.
@@ -9,6 +8,8 @@ Python ve `tkinter` kullanılarak geliştirilmiş, hedef kategoriye göre düşe
 - `rekorlar.json` üzerinden yerel rekor kaydı ve sıralaması
 - Koyu lacivert zeminli, kartlı ve Türkçe karakter destekli arayüz
 
+## Yapay Zekâ Kullanımı
+Bu projenin geliştirme sürecinde oyun mantığının kurgulanması, arayüzün modernleştirilmesi, hata ayıklama ve dokümantasyon adımlarında Antigravity ve Gemini yapay zekâ araçlarından birlikte yararlanılmıştır.
+
 ## Çalıştırma
-```bash
 python main.py
